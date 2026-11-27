@@ -1,0 +1,57 @@
+.wrapProdutos{
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 70px 5% 30px;
+  background-color: var(--dark);
+  color: var(--light);
+}
+
+.wrapProdutos h1{
+  margin-bottom: 24px;
+}
+
+.grid{
+  display: grid;
+  grid-template-columns: repeat(3, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.card{
+  padding: 16px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  color: #111111;
+  box-shadow: var(--sombra);
+}
+
+.image{
+  aspect-ratio: 16 / 10;
+  display: grid;
+  place-items: center;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  background-color: #dfe7ef;
+  color: var(--azul);
+  font-weight: bold;
+}
+
+.card h2{
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+.card p{
+  color: #667085;
+}
+
+@media (max-width: 800px){
+  .grid{
+    grid-template-columns: repeat(2, minmax(180px, 1fr));
+  }
+}
+
+@media (max-width: 500px){
+  .grid{
+    grid-template-columns: 1fr;
+  }
+}
